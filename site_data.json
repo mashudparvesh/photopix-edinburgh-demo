@@ -1,0 +1,166 @@
+{
+  "tagline": "Capture Edinburgh's timeless beauty with professional photography.",
+  "hero_headline": "Stunning Photography That Tells Your Authentic Story",
+  "hero_subtext": "Based in the heart of Edinburgh, Photopix delivers breathtaking imagery tailored to your unique moments. We combine local expertise with creative vision to produce timeless visual memories.",
+  "about_headline": "Why Edinburgh Clients Choose Photopix",
+  "about_text": "With years of dedicated experience capturing the charm of Edinburgh and beyond, Photopix is built on a passion for authentic storytelling. We pride ourselves on creating a comfortable, professional environment that brings out the best in every subject. Trust us to preserve your most important milestones with artistry and precision.",
+  "stats": [
+    {
+      "value": "10+",
+      "label": "Years Experience"
+    },
+    {
+      "value": "500+",
+      "label": "Happy Clients"
+    },
+    {
+      "value": "4.9\u2605",
+      "label": "Verified Rating"
+    }
+  ],
+  "estimator_title": "Edinburgh Photography Project Estimator",
+  "estimator_base_price": 150,
+  "estimator_unit_label": "Project Scope / Hours (1\u201310)",
+  "estimator_addons": [
+    {
+      "label": "Priority Same-Day Editing",
+      "price": 75
+    },
+    {
+      "label": "Extended Online Gallery Storage",
+      "price": 120
+    },
+    {
+      "label": "Additional Location Shoot",
+      "price": 60
+    }
+  ],
+  "services": [
+    {
+      "title": "Portrait Session",
+      "category": "Core",
+      "price": "\u00a3149",
+      "description": "Professional individual or family portraiture capturing natural expressions. Includes edited high-resolution digital files."
+    },
+    {
+      "title": "Commercial & Brand",
+      "category": "Core",
+      "price": "\u00a3299",
+      "description": "Elevate your business presence with striking commercial photography tailored for Edinburgh brands. Perfect for websites, social media, and marketing campaigns."
+    },
+    {
+      "title": "Full Event Coverage",
+      "category": "Premium",
+      "price": "\u00a3499",
+      "description": "Comprehensive documentation of your corporate event, party, or celebration. We capture candid moments and key highlights seamlessly."
+    },
+    {
+      "title": "Custom Consultation",
+      "category": "Consultation",
+      "price": "Free Quote",
+      "description": "Discuss your creative vision and bespoke requirements with our lead photographer. We provide tailored plans to match your exact needs."
+    }
+  ],
+  "portfolio": [
+    {
+      "title": "Historic Old Town Portrait",
+      "category": "Portrait",
+      "image": "https://pixabay.com/get/g44129a6bf7a44bb5e4cff3647ea0978898b095a3aeea368c30566ebe685421d7322752a1d80f847ca8f3ee69ac41944c40ce0d5dcca53da3763ea68fc07d8251_1280.jpg"
+    },
+    {
+      "title": "Modern Commercial Space",
+      "category": "Commercial",
+      "image": "https://pixabay.com/get/g3c92322f4c7bd44a2833d76e17204d2bca1c0064e09348cc8af8933626ce99eb7e4a7319fdead74038efbaf52a375c34c0c2d09abf93e47a1e3aec0c3116f4f4_1280.png"
+    },
+    {
+      "title": "Edinburgh Castle Backdrop",
+      "category": "Featured",
+      "image": "https://pixabay.com/get/g2b259ab2db65cf729d3f2e133882906ec7718daf38aa06398c4d15f11b7b73af53338cb9953bd01e961d733b126e2dd3a3451b5795907d2baa88b0e5ae91b8a1_1280.jpg"
+    },
+    {
+      "title": "Candid Event Highlights",
+      "category": "Event",
+      "image": "https://pixabay.com/get/g759174329a563df0406fe6a0333936897f05b4468aca3adc3e5f20e7fa5278658d868dbc57bf7160a6409713fc97712468587851e33ab29aaf189953c7bb5992_1280.jpg"
+    }
+  ],
+  "blogs": [
+    {
+      "title": "Top 5 Scenic Photography Spots in Edinburgh",
+      "date": "Dec 2026",
+      "read_time": "4 min read",
+      "image": "https://pixabay.com/get/g44129a6bf7a44bb5e4cff3647ea0978898b095a3aeea368c30566ebe685421d7322752a1d80f847ca8f3ee69ac41944c40ce0d5dcca53da3763ea68fc07d8251_1280.jpg",
+      "summary": "Discover the most breathtaking hidden gems across Edinburgh for your next photoshoot.",
+      "body": "Edinburgh is a city defined by its dramatic architecture, winding cobblestone streets, and sweeping panoramic views. Finding the right backdrop can completely transform a portrait or commercial shoot, elevating it from ordinary to extraordinary. In this guide, we explore some of our favorite local locations that offer unmatched visual depth.\n\nFrom the historic heights of Calton Hill to the rustic charm of Dean Village, each spot carries its own distinct mood and lighting challenges. Morning light over the Firth of Forth provides a soft, cinematic quality, while the afternoon sun casts deep shadows across the stone facades of the Old Town. Knowing how to utilize these natural elements is essential for professional results.\n\nWhether you are planning a family session or a personal branding update, choosing the right location sets the tone. We always recommend scouting locations at the exact time of day your shoot will take place to understand crowd levels and light patterns. Let Photopix guide you to the perfect Edinburgh frame."
+    },
+    {
+      "title": "How to Prepare for Your Professional Portrait Session",
+      "date": "Nov 2026",
+      "read_time": "5 min read",
+      "image": "https://pixabay.com/get/g3c92322f4c7bd44a2833d76e17204d2bca1c0064e09348cc8af8933626ce99eb7e4a7319fdead74038efbaf52a375c34c0c2d09abf93e47a1e3aec0c3116f4f4_1280.png",
+      "summary": "Simple, actionable tips to ensure you look and feel your absolute best in front of the camera.",
+      "body": "Stepping in front of the camera can feel daunting, but proper preparation makes all the difference. The key is to focus on comfort and authenticity rather than rigid posing. When you feel relaxed, your true personality shines through in every frame.\n\nWardrobe choice plays a critical role in the final look of your photographs. We generally suggest avoiding distracting logos or overly busy patterns, opting instead for solid colors and textures that complement your skin tone. Bringing a couple of options allows us to vary the mood and style throughout the session.\n\nFinally, remember to get a good night's rest and stay hydrated before your shoot. Our experienced photographers at Photopix will guide you through every pose and expression adjustment, ensuring a fun and stress-free experience from start to finish."
+    },
+    {
+      "title": "The Impact of Quality Visuals on Edinburgh Businesses",
+      "date": "Oct 2026",
+      "read_time": "3 min read",
+      "image": "https://pixabay.com/get/g2b259ab2db65cf729d3f2e133882906ec7718daf38aa06398c4d15f11b7b73af53338cb9953bd01e961d733b126e2dd3a3451b5795907d2baa88b0e5ae91b8a1_1280.jpg",
+      "summary": "Why investing in professional commercial photography drives higher customer engagement and trust.",
+      "body": "In today's digital marketplace, first impressions happen in seconds. High-quality commercial photography immediately communicates professionalism, quality, and attention to detail to potential customers browsing your website or social media channels.\n\nStock photography can feel impersonal and disconnected from your actual brand identity. By showcasing real team members, authentic workspace environments, and genuine product offerings, Edinburgh businesses build a deeper emotional connection with their local audience.\n\nInvesting in professional media is not an expense; it is a core asset that generates long-term returns. Let Photopix help you build a cohesive visual library that sets your business apart from the competition."
+    }
+  ],
+  "careers": [
+    {
+      "role": "Lead Photographer Specialist",
+      "type": "Full-Time",
+      "location": "Edinburgh",
+      "pay": "Competitive",
+      "summary": "Seeking an experienced and creative photographer to lead portrait and commercial shoots across Edinburgh."
+    },
+    {
+      "role": "Client & Project Coordinator",
+      "type": "Full-Time",
+      "location": "Edinburgh",
+      "pay": "Competitive",
+      "summary": "Manage client bookings, scheduling, and digital asset delivery with exceptional organizational skills."
+    }
+  ],
+  "testimonials": [
+    {
+      "author": "Sarah M.",
+      "role": "Local Resident",
+      "quote": "Photopix captured our family milestones with incredible warmth and artistry. The photos turned out better than we ever could have imagined!"
+    },
+    {
+      "author": "David K.",
+      "role": "Edinburgh Business Owner",
+      "quote": "Our brand imagery was completely transformed after working with Photopix. Highly professional, punctual, and an absolute joy to collaborate with."
+    },
+    {
+      "author": "Elena R.",
+      "role": "Event Coordinator",
+      "quote": "We hire Photopix for all our major corporate functions in Edinburgh. Their eye for candid moments and stunning lighting is unmatched."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you provide upfront written estimates?",
+      "a": "Yes, clear transparent pricing before any work begins."
+    },
+    {
+      "q": "Are you licensed and insured in Edinburgh?",
+      "a": "Fully licensed, bonded, and insured."
+    },
+    {
+      "q": "How fast can we get started?",
+      "a": "Most appointments are scheduled within 24\u201348 hours."
+    }
+  ],
+  "business_name": "Photopix",
+  "category": "Photographer",
+  "phone": "+44 7969 959649",
+  "email": "photopixedinburgh@gmail.com",
+  "address": "Edinburgh, United Kingdom",
+  "hero_image": "https://pixabay.com/get/g16eb50dabd2805d6f0890162932f2d4a9049592992660b39becfd038d3b871e29b3d990a745ea23c5f6a03e9e05f803bc851f8e907548b10e97436a0fa354f57_1280.jpg",
+  "about_image": "https://pixabay.com/get/g2572a4a56364fe59c9b9fa3045d2f58b6e77355fa81918bcb3036ecff4219416dbe79a25e8c5f20f354219e7d478740ed57c2d9cb3ed56f9b5fdd2689a45a734_1280.jpg"
+}
